@@ -7,7 +7,6 @@ THEME_BY_PREFIX = {
     "8": "Technological",
 }
 
-
 class ISO27001Control(BaseModel):
     id: str
     theme: str

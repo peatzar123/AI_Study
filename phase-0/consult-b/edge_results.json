@@ -1,0 +1,46 @@
+{
+  "suite": "gapB",
+  "command": "python gap_tracker.py {in}",
+  "results": {
+    "G1": {
+      "exit_code": 0,
+      "stdout": "{\r\n  \"Organizational\": 50.0,\r\n  \"People\": 0.0,\r\n  \"Physical\": 0.0,\r\n  \"Technological\": 50.0\r\n}\r\n",
+      "stderr": ""
+    },
+    "G2": {
+      "exit_code": 0,
+      "stdout": "{\r\n  \"Organizational\": 50.0,\r\n  \"People\": 0.0,\r\n  \"Physical\": 0.0,\r\n  \"Technological\": 100.0\r\n}\r\n",
+      "stderr": ""
+    },
+    "G3": {
+      "exit_code": 0,
+      "stdout": "{\r\n  \"Organizational\": 66.7,\r\n  \"People\": 100.0,\r\n  \"Physical\": 0.0,\r\n  \"Technological\": 0.0\r\n}\r\n",
+      "stderr": ""
+    },
+    "G4": {
+      "exit_code": 0,
+      "stdout": "{\r\n  \"Organizational\": 50.0,\r\n  \"People\": 0.0,\r\n  \"Physical\": 0.0,\r\n  \"Technological\": 0.0\r\n}\r\n",
+      "stderr": ""
+    },
+    "G5": {
+      "exit_code": 0,
+      "stdout": "{\r\n  \"Organizational\": 50.0,\r\n  \"People\": 0.0,\r\n  \"Physical\": 0.0,\r\n  \"Technological\": 0.0\r\n}\r\n",
+      "stderr": ""
+    },
+    "G6": {
+      "exit_code": 0,
+      "stdout": "{\r\n  \"Organizational\": 0.0,\r\n  \"People\": 0.0,\r\n  \"Physical\": 0.0,\r\n  \"Technological\": 0.0\r\n}\r\n",
+      "stderr": ""
+    },
+    "G7": {
+      "exit_code": 1,
+      "stdout": "{\"error\": \"'evidence'\"}\r\n",
+      "stderr": ""
+    },
+    "G8": {
+      "exit_code": 1,
+      "stdout": "{\"error\": \"No columns to parse from file\"}\r\n",
+      "stderr": ""
+    }
+  }
+}

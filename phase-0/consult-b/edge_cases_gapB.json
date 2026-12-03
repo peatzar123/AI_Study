@@ -1,0 +1,95 @@
+{
+  "suite": "gapB",
+  "command_example": "python gap_tracker.py {in}",
+  "rule": "input ใช้ไม่ได้ ให้พิมพ์ {\"error\": \"...\"} ออก stdout และจบด้วย exit code ที่ไม่ใช่ 0",
+  "cases": [
+    {
+      "id": "G1",
+      "title": "ข้อมูลปกติ",
+      "expect": "ok",
+      "files": [
+        [
+          "status.csv",
+          "control_id,status,evidence\n5.1,implemented,a.pdf\n5.2,implemented,\n6.1,partial,b.pdf\n7.1,not,\n8.1,implemented,c.pdf\n8.2,not,\n"
+        ]
+      ]
+    },
+    {
+      "id": "G2",
+      "title": "evidence เป็นตัวเลข",
+      "expect": "ok",
+      "files": [
+        [
+          "status.csv",
+          "control_id,status,evidence\n5.1,implemented,2569\n5.2,implemented,\n8.1,implemented,2024\n"
+        ]
+      ]
+    },
+    {
+      "id": "G3",
+      "title": "status มีช่องว่างและตัวพิมพ์ปน",
+      "expect": "ok",
+      "files": [
+        [
+          "status.csv",
+          "control_id,status,evidence\n5.1, Implemented ,a.pdf\n5.2,IMPLEMENTED,b.pdf\n5.3,Partial,c.pdf\n6.1,implemented ,d.pdf\n"
+        ]
+      ]
+    },
+    {
+      "id": "G4",
+      "title": "evidence เป็นช่องว่างล้วน",
+      "expect": "ok",
+      "files": [
+        [
+          "status.csv",
+          "control_id,status,evidence\n5.1,implemented,\"   \"\n5.2,implemented,x.pdf\n"
+        ]
+      ]
+    },
+    {
+      "id": "G5",
+      "title": "รหัสไม่รู้จักและ 5.10",
+      "expect": "ok",
+      "files": [
+        [
+          "status.csv",
+          "control_id,status,evidence\n5.1,implemented,a.pdf\n5.10,not,\n9.1,implemented,z.pdf\n"
+        ]
+      ]
+    },
+    {
+      "id": "G6",
+      "title": "มีแต่ header",
+      "expect": "ok",
+      "files": [
+        [
+          "status.csv",
+          "control_id,status,evidence\n"
+        ]
+      ]
+    },
+    {
+      "id": "G7",
+      "title": "ไม่มีคอลัมน์ evidence",
+      "expect": "error",
+      "files": [
+        [
+          "status.csv",
+          "control_id,status\n5.1,implemented\n"
+        ]
+      ]
+    },
+    {
+      "id": "G8",
+      "title": "ไฟล์ว่าง 0 byte",
+      "expect": "error",
+      "files": [
+        [
+          "status.csv",
+          ""
+        ]
+      ]
+    }
+  ]
+}
